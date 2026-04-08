@@ -1,16 +1,32 @@
-## Hi there 👋
+Olá, eu sou o Raphael! 👋
+Desenvolvedor front-end em formação, apaixonado por criar sites e sempre aprender novas tecnologias. Atualmente focado em solidificar minha base em HTML, CSS e JavaScript.
 
-<!--
-**Raphagalv/Raphagalv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sobre mim
+📍 Cabedelo, Paraíba — Brasil
+📚 Estudando engenharia de softwares pela Gran faculdade
+🎯 Objetivo: entrar no mercado de tecnologia como dev full-stack
+🚀 Sempre construindo projetos para aprender na prática
 
-Here are some ideas to get you started:
+Tecnologias que uso:
+HTML5
+CSS3
+JavaScript
+Em aprendizado: React e type
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+Projetos em destaque
+
+Lista de compras - landing page com JS nativo
+
+Zingen — Landing page de karaokê
+
+Sniptap — Landing page focada em trabalhar com animações CSS
+
+Site de loja de patins com animações e banner infinito em CSS puro.
+
+Convert — Conversor de moedas
+
+
+Contato
+📧 raphaelgcavalcanti@hotmail.com
+💼 LinkedIn: (https://www.linkedin.com/in/raphael-galv%C3%A3o-70844a218/)
